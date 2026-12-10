@@ -36,6 +36,23 @@ entries:
     - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.14.0/nuodb-cp-config-2.14.0.tgz
     version: 2.14.0
   - apiVersion: v2
+    appVersion: 2.13.2
+    created: "2026-12-10T20:58:38.452460523Z"
+    description: NuoDB Control Plane Configuration
+    digest: d6d3a5873e1c3409f5f0f830b707cb4ec7358b869b2a72e2246dd8b015557603
+    home: https://github.com/nuodb/nuodb-control-plane/charts/nuodb-cp-config
+    icon: https://raw.githubusercontent.com/nuodb/nuodb-helm-charts/master/images/nuodb.svg
+    keywords:
+    - nuodb
+    maintainers:
+    - email: support@nuodb.com
+      name: NuoDB
+    name: nuodb-cp-config
+    type: application
+    urls:
+    - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.13.2/nuodb-cp-config-2.13.2.tgz
+    version: 2.13.2
+  - apiVersion: v2
     appVersion: 2.13.1
     created: "2026-09-16T21:07:32.342523047Z"
     description: NuoDB Control Plane Configuration
@@ -312,6 +329,25 @@ entries:
     urls:
     - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.14.0/nuodb-cp-crd-2.14.0.tgz
     version: 2.14.0
+  - apiVersion: v2
+    appVersion: 2.13.2
+    created: "2026-12-10T20:58:38.462494734Z"
+    description: NuoDB Control Plane custom resource definitions (CRDs)
+    digest: ca654b3e325fa4b0189228527801217dd68e2c548e25ca5a9f15766473c902c9
+    home: https://github.com/nuodb/nuodb-control-plane/charts/nuodb-cp-crd
+    icon: https://raw.githubusercontent.com/nuodb/nuodb-helm-charts/master/images/nuodb.svg
+    keywords:
+    - nuodb
+    - operator
+    - crd
+    maintainers:
+    - email: support@nuodb.com
+      name: NuoDB
+    name: nuodb-cp-crd
+    type: application
+    urls:
+    - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.13.2/nuodb-cp-crd-2.13.2.tgz
+    version: 2.13.2
   - apiVersion: v2
     appVersion: 2.13.1
     created: "2026-09-16T21:07:32.343594151Z"
@@ -847,6 +883,16 @@ entries:
     - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.14.0/nuodb-cp-doc-2.14.0.tgz
     version: 2.14.0
   - apiVersion: v2
+    appVersion: 2.13.2
+    created: "2026-12-10T20:58:38.464120882Z"
+    description: Interactive documentation for the NuoDB Control Plane REST API
+    digest: 95914059e05b74aa3068a1d2e5930d0ae0f1ffef083a285bde61792d90698b37
+    name: nuodb-cp-doc
+    type: application
+    urls:
+    - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.13.2/nuodb-cp-doc-2.13.2.tgz
+    version: 2.13.2
+  - apiVersion: v2
     appVersion: 2.13.1
     created: "2026-09-16T21:07:32.346279728Z"
     description: Interactive documentation for the NuoDB Control Plane REST API
@@ -1155,6 +1201,25 @@ entries:
     urls:
     - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.14.0/nuodb-cp-external-operator-2.14.0.tgz
     version: 2.14.0
+  - apiVersion: v2
+    appVersion: 2.13.2
+    created: "2026-12-10T20:58:38.464565863Z"
+    description: NuoDB Control Plane External Operator
+    digest: 5d6c9ce0e8b322bd014d4c3cfc22e3a6c61d97e58a5a670c8b7feb6fe82dd9f1
+    home: https://github.com/nuodb/nuodb-control-plane/charts/nuodb-cp-external-operator
+    icon: https://raw.githubusercontent.com/nuodb/nuodb-helm-charts/master/images/nuodb.svg
+    keywords:
+    - nuodb
+    - controller
+    - operator
+    maintainers:
+    - email: support@nuodb.com
+      name: NuoDB
+    name: nuodb-cp-external-operator
+    type: application
+    urls:
+    - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.13.2/nuodb-cp-external-operator-2.13.2.tgz
+    version: 2.13.2
   - apiVersion: v2
     appVersion: 2.13.1
     created: "2026-09-16T21:07:32.346881214Z"
@@ -1493,6 +1558,32 @@ entries:
     urls:
     - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.14.0/nuodb-cp-operator-2.14.0.tgz
     version: 2.14.0
+  - apiVersion: v2
+    appVersion: 2.13.2
+    created: "2026-12-10T20:58:38.466662355Z"
+    dependencies:
+    - condition: cpOperator.samples.serviceTiers.enabled
+      name: nuodb-cp-config
+      repository: https://nuodb.github.io/nuodb-cp-releases/charts
+      tags:
+      - configuration
+      version: 2.13.2
+    description: NuoDB Control Plane Operator
+    digest: 64cbe6e413063e03481e669f048a0596dcfcffc0ac3ad9489d24b1c0906e2b21
+    home: https://github.com/nuodb/nuodb-control-plane/charts/nuodb-cp-operator
+    icon: https://raw.githubusercontent.com/nuodb/nuodb-helm-charts/master/images/nuodb.svg
+    keywords:
+    - nuodb
+    - controller
+    - operator
+    maintainers:
+    - email: support@nuodb.com
+      name: NuoDB
+    name: nuodb-cp-operator
+    type: application
+    urls:
+    - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.13.2/nuodb-cp-operator-2.13.2.tgz
+    version: 2.13.2
   - apiVersion: v2
     appVersion: 2.13.1
     created: "2026-09-16T21:07:32.348853015Z"
@@ -2142,6 +2233,24 @@ entries:
     - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.14.0/nuodb-cp-rest-2.14.0.tgz
     version: 2.14.0
   - apiVersion: v2
+    appVersion: 2.13.2
+    created: "2026-12-10T20:58:38.467100986Z"
+    description: NuoDB Control Plane REST service
+    digest: bd393a25350a9ed135c3aabfd26cc726b8c45476e93ed2b2cab63db0bb107387
+    home: https://github.com/nuodb/nuodb-control-plane/charts/nuodb-cp-rest
+    icon: https://raw.githubusercontent.com/nuodb/nuodb-helm-charts/master/images/nuodb.svg
+    keywords:
+    - nuodb
+    - rest
+    maintainers:
+    - email: support@nuodb.com
+      name: NuoDB
+    name: nuodb-cp-rest
+    type: application
+    urls:
+    - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.13.2/nuodb-cp-rest-2.13.2.tgz
+    version: 2.13.2
+  - apiVersion: v2
     appVersion: 2.13.1
     created: "2026-09-16T21:07:32.34944045Z"
     description: NuoDB Control Plane REST service
@@ -2627,4 +2736,4 @@ entries:
     urls:
     - https://github.com/nuodb/nuodb-cp-releases/releases/download/v2.1.0/nuodb-cp-rest-2.1.0.tgz
     version: 2.1.0
-generated: "2026-12-10T20:19:31.303758176Z"
+generated: "2026-12-10T20:58:38.443533621Z"
